@@ -1,0 +1,19 @@
+
+# Secrets
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache  
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+.vscode/
